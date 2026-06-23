@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Aladdin Shawarma — Authentic Arabian flavors in Pondicherry. Browse our premium menu of shawarmas, kebabs, burgers, rolls and more.">
+  <meta name="theme-color" content="#0A1628">
+  <meta property="og:title" content="Aladdin Shawarma — Authentic Arabian Flavors">
+  <meta property="og:description" content="Premium shawarmas, charcoal kebabs, burgers & mocktails in Pondicherry.">
+  <title>Aladdin Shawarma — Authentic Arabian Flavors</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+<body>
+
+  <!-- LOADING SCREEN -->
+  <div id="loading-screen" aria-hidden="true">
+    <div class="loader-crescent">☽</div>
+    <div class="loader-logo">Aladdin Shawarma</div>
+  </div>
+
+  <!-- TOP NAV -->
+  <header class="top-nav" role="banner">
+    <div class="nav-logo-wrap">
+      <div class="nav-logo-icon" aria-hidden="true">🕌</div>
+      <div class="nav-brand">
+        Aladdin Shawarma
+        <span>Authentic Arabian Flavors</span>
+      </div>
+    </div>
+    <!-- <div class="nav-rating" aria-label="Rating 4.8 stars">
+      ⭐ 4.8
+    </div> -->
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+
+    <!-- ══ HOME SECTION ══ -->
+    <section id="home-section" aria-label="Home">
+
+      <!-- HERO -->
+      <div class="hero" role="region" aria-label="Welcome">
+        <div class="geo-bg" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+
+        <div class="hero-badge fade-in" style="animation-delay:0.1s">
+          ✦ Est. in Pondicherry ✦
+        </div>
+
+        <div class="hero-logo-circle fade-in" style="animation-delay:0.2s" aria-hidden="true">
+          🕌
+        </div>
+
+        <h1 class="hero-title fade-up" style="animation-delay:0.3s">
+          <em>Aladdin</em> Shawarma
+        </h1>
+        <p class="hero-sub fade-up" style="animation-delay:0.4s">Authentic Arabian Flavors</p>
+
+        <div class="hero-info-row fade-up" style="animation-delay:0.5s">
+          <!-- <span class="hero-info-item">
+            <span class="icon">⭐</span> 4.8 Rating (2,400+ reviews)
+          </span> -->
+          <!-- <span class="hero-info-item">
+            <span class="icon">📍</span> Pondicherry
+          </span> -->
+          <span class="hero-info-item">
+            <span class="icon">🕒</span> Open Daily
+          </span>
+        </div>
+
+        <div class="hero-divider" aria-hidden="true"></div>
+
+        <div class="hero-tags fade-up" style="animation-delay:0.6s">
+          <span class="hero-tag">🫔 Shawarma</span>
+          <span class="hero-tag">🔥 Kebabs</span>
+          <span class="hero-tag">🍔 Burgers</span>
+          <span class="hero-tag">🍹 Mocktails</span>
+          <span class="hero-tag">🥗 Salads</span>
+        </div>
+
+        <div class="hero-arch" aria-hidden="true"></div>
+      </div>
+
+      <!-- SEARCH + CATEGORIES -->
+      <div class="search-section" role="search" aria-label="Menu search and filter">
+        <div class="search-wrap">
+          <span class="search-icon" aria-hidden="true">🔍</span>
+          <input
+            type="search"
+            id="search-input"
+            placeholder="Search shawarma, kebab, burger…"
+            autocomplete="off"
+            aria-label="Search menu items"
+          >
+          <button class="search-clear" aria-label="Clear search" title="Clear search">✕</button>
+        </div>
+        <nav class="category-scroll" aria-label="Menu categories" role="navigation"></nav>
+      </div>
+
+      <!-- SECTION HEADER -->
+      <div class="section-header">
+        <h2 class="section-title">Our Menu</h2>
+        <span class="section-count" id="item-count"></span>
+      </div>
+      <span class="arabic-ornament" aria-hidden="true">✦ ❖ ✦</span>
+
+      <!-- MENU ITEMS -->
+      <div id="menu-container" role="list" aria-label="Menu items"></div>
+
+      <!-- DETAIL MODAL -->
+      <div id="detail-modal" class="detail-modal" aria-hidden="true">
+        <div class="detail-modal-backdrop"></div>
+        <div class="detail-modal-panel" role="dialog" aria-modal="true" aria-labelledby="detail-modal-title">
+          <button class="detail-modal-close" aria-label="Close details">✕</button>
+          <div class="detail-modal-img-wrap">
+            <img id="detail-modal-img" class="detail-modal-img" src="" alt="" loading="lazy">
+          </div>
+          <div class="detail-modal-body">
+            <div class="detail-modal-header">
+              <h2 id="detail-modal-title" class="detail-modal-title"></h2>
+              <div class="detail-modal-meta">
+                <span id="detail-modal-price" class="detail-price"></span>
+                <span id="detail-modal-rating" class="detail-rating"></span>
+              </div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-section-label">How it's made</div>
+              <p id="detail-modal-description" class="detail-desc"></p>
+            </div>
+            <div class="detail-section">
+              <div class="detail-section-label">Taste profile</div>
+              <div id="detail-modal-taste" class="taste-chips"></div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-section-label">Ingredients</div>
+              <div id="detail-modal-ingredients" class="ingredient-chips"></div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-section-label">Spice level</div>
+              <div id="detail-modal-spice" class="spice-bar"></div>
+            </div>
+            <div class="detail-section">
+              <div class="detail-section-label">Chef's note</div>
+              <p id="detail-modal-note" class="detail-desc"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- NO RESULTS -->
+      <div id="no-results" class="no-results" aria-live="polite">
+        <div class="no-results-icon" aria-hidden="true">🔍</div>
+        <div class="no-results-title">Nothing found</div>
+        <p class="no-results-sub">Try a different search or browse all categories</p>
+      </div>
+
+      <!-- RESTAURANT INFO -->
+      <section class="restaurant-info" aria-label="Restaurant information" id="contact-section">
+        <div class="geo-bg" aria-hidden="true"></div>
+<!-- 
+        <div class="section-header" style="position:relative;z-index:1">
+          <h2 class="section-title">About Us</h2>
+        </div> -->
+
+        <!-- About -->
+        <!-- <div class="info-card" style="position:relative;z-index:1">
+          <div class="info-card-header">
+            <div class="info-icon" aria-hidden="true">🕌</div>
+            <div class="info-card-title">Aladdin Shawarma</div>
+          </div>
+          <p class="info-text" id="about-text">Loading…</p>
+        </div> -->
+
+        <!-- Hours -->
+        <div class="info-card" style="position:relative;z-index:1">
+          <div class="info-card-header">
+            <div class="info-icon" aria-hidden="true">🕒</div>
+            <div class="info-card-title">Opening Hours</div>
+          </div>
+          <div class="hours-row"><span class="hours-dot" style="background:#1B8A3E"></span>Monday – Friday &nbsp;·&nbsp; 11:00 AM – 11:30 PM</div>
+          <div class="hours-row"><span class="hours-dot" style="background:#1B8A3E"></span>Saturday &nbsp;·&nbsp; 11:00 AM – 12:00 AM</div>
+          <div class="hours-row"><span class="hours-dot" style="background:#1B8A3E"></span>Sunday &nbsp;·&nbsp; 12:00 PM – 11:30 PM</div>
+        </div>
+
+        <!-- Contact -->
+        <div class="info-card contact-card" style="position:relative;z-index:1">
+          <div class="info-card-header">
+            <div class="info-icon" aria-hidden="true">📞</div>
+            <div class="info-card-title">CONTACT — A.R.SHRENATH</div>
+          </div>
+          <p class="info-text">Modern digital menus • Restaurant websites • Branding</p>
+          <div class="contact-btns">
+            <a id="wa-link" href="#" class="contact-btn contact-btn-wa" target="_blank" rel="noopener" aria-label="WhatsApp A.R. Shrenath">
+              📞 +91 8072779321
+            </a>
+          </div>
+        </div>
+
+        <div class="arabic-divider" aria-hidden="true">✦ ❖ ✦ ❖ ✦</div>
+      </section>
+
+    </section><!-- /home-section -->
+
+    <!-- ══ SPECIALS SECTION ══ -->
+    <section id="specials-section" class="page-hidden" aria-label="Chef's specials">
+      <div class="specials-section">
+        <div class="specials-banner">
+          <div class="geo-bg" aria-hidden="true"></div>
+          <div class="specials-title">⭐ Chef's Bestsellers</div>
+          <p class="specials-sub">Our most-loved dishes — handpicked by our chefs and loved by thousands of guests.</p>
+        </div>
+      </div>
+      <div class="section-header">
+        <h2 class="section-title">Bestsellers</h2>
+      </div>
+      <div id="specials-grid" class="menu-grid menu-section" role="list" aria-label="Bestseller items"></div>
+    </section>
+
+  </main>
+
+  <!-- SCROLL TO TOP -->
+  <button id="scroll-top" class="scroll-top" aria-label="Scroll to top" title="Back to top">↑</button>
+
+  <!-- BOTTOM NAV -->
+  <nav class="bottom-nav" aria-label="Main navigation">
+    <button class="bnav-btn active" data-section="home" aria-label="Home">
+      <span class="bicon" aria-hidden="true">🏠</span>
+      <span>Home</span>
+    </button>
+    <button class="bnav-btn" data-section="home" aria-label="Menu" onclick="document.getElementById('search-input').scrollIntoView({behavior:'smooth'})">
+      <span class="bicon" aria-hidden="true">📖</span>
+      <span>Menu</span>
+    </button>
+    <button class="bnav-btn" data-section="specials" aria-label="Specials">
+      <span class="bicon" aria-hidden="true">⭐</span>
+      <span>Specials</span>
+    </button>
+    <button class="bnav-btn" data-section="home" aria-label="Contact" onclick="document.getElementById('contact-section').scrollIntoView({behavior:'smooth'})">
+      <span class="bicon" aria-hidden="true">📍</span>
+      <span>Contact</span>
+    </button>
+  </nav>
+
+  <!-- SCRIPTS -->
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    // Bottom nav special handling
+    document.querySelectorAll('.bnav-btn[data-section]').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const section = btn.dataset.section;
+        document.querySelectorAll('.bnav-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const homeSection = document.getElementById('home-section');
+        const specialsSection = document.getElementById('specials-section');
+        if (section === 'specials') {
+          homeSection.classList.add('page-hidden');
+          specialsSection.classList.remove('page-hidden');
+        } else {
+          homeSection.classList.remove('page-hidden');
+          specialsSection.classList.add('page-hidden');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
